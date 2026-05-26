@@ -1,0 +1,79 @@
+[
+    {
+        "name": "Přehrada Olešná",
+        "category": [
+            "Voda",
+            "Příroda",
+            "Sport"
+        ],
+        "gps": "49.6663222, 18.3160972",
+        "description": "Místo pro koupání, procházku, bruslení a další. Parkování zdarma"
+    },
+    {
+        "name": "Pláž Žermanice",
+        "category": [
+            "Voda",
+            "Příroda"
+        ],
+        "gps": "49.7315681, 18.4512961",
+        "description": "Klidné místo s lavičkou. Parkování cca 50m, zdarma."
+    },
+    {
+        "name": "Sochařský park",
+        "category": [
+            "Umění",
+            "Výhled",
+            "Příroda"
+        ],
+        "gps": "49.7450428, 18.5305294",
+        "description": "Super místo na piknik. Parkování poblíž, zdarma."
+    },
+    {
+        "name": "Nová Osmička",
+        "category": [
+            "Kultura",
+            "Hangout spot"
+        ],
+        "gps": "49.6764919, 18.3584581",
+        "description": "Všestranné místo v bývalém průmyslovém areálu. Parkování zdarma u vstupu, případně u Billy.",
+        "website": "https://www.novaosmicka.cz/program"
+    },
+    {
+        "name": "Prašivá",
+        "category": [
+            "Příroda",
+            "Výhled",
+            "Sport"
+        ],
+        "gps": "49.6367022, 18.4816964",
+        "description": "Výhled na Frýdek-Místek. Parkování pod kopcem cca 100 m od rozcestí Kamenité, případně trochu dál na parkovišti Harenda, obojí zdarma."
+    },
+    {
+        "name": "Lom Šífr",
+        "category": [
+            "Voda",
+            "Příroda"
+        ],
+        "gps": "49.9452903, 17.6589489",
+        "description": "Klidné místo u vody, vhodné na koupání. Parkování poblíž zdarma."
+    },
+    {
+        "name": "Urbex test",
+        "category": [
+            "Urbex"
+        ],
+        "gps": "49.8355856, 17.8607314",
+        "description": "Testovací místo pro urbex."
+    },
+    {
+        "name": "Opavské arboretum",
+        "category": [
+            "Příroda",
+            "Kultura",
+            "Zvířata"
+        ],
+        "gps": "49.9334450, 17.7730867",
+        "description": "Klidné místo s bohatou faunou a flórou. Je zde vstupné, doporučuji se podívat na web. Parkování zdarma před vstupní bránou.",
+        "website": "https://www.szm.cz/rubrika/16/expozicni-arealy/arboretum-novy-dvur.html"
+    }
+]
